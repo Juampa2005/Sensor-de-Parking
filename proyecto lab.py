@@ -10,8 +10,8 @@ import json
 # 1. CONFIGURACION WIFI
 # ==================================================
 
-SSID = "INFINITUM3E45_2.4_EXT"
-PASSWORD = "DCT6R5fRc4"
+SSID = " wifi "
+PASSWORD = "contrasena"
 
 wlan = network.WLAN(network.STA_IF)
 
